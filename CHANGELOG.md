@@ -1,5 +1,13 @@
 # 识框更新日志
 
+## [0.4.0](https://github.com/llllllgc/FrameSense/releases/tag/v0.4.0)
+
+- 新增多图拼贴、照片墙与像素年份，共 17 种模板。电影三联可以分别放入三张照片。
+- 新增自定义比例、可收起的样式栏和素材栏，左右双联自动旋转横向机身。
+- 支持视频素材和 MP4 导出。可用格式和编码能力取决于系统。
+- 机身库包含 12 个品牌的 122 款相机及 4 款大疆带屏遥控器，共 129 个选项。新增 Pocket 4、4P、Action 6 和理光 GR IV 等。
+- 虚化悬浮可切换纯色背景。导出照片和视频时可加文字或透明 PNG 水印。
+
 ## [0.3.0](https://github.com/llllllgc/FrameSense/releases/tag/v0.3.0)
 
 - 提供 macOS Apple 芯片版和 Windows x64 版，两端使用同一套 8 种拼贴模板和机身库。
