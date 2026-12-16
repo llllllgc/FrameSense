@@ -1,5 +1,9 @@
 # 识框更新日志
 
+## [0.6.1](https://github.com/llllllgc/FrameSense/releases/tag/v0.6.1)
+
+与上次公开发布的 0.4.0 相比，本版新增 7 种胶片模板、胶卷和一次性相机选择，支持随构图旋转的摄影参数与可选色卡。更新了 6 张高清胶卷图，并增加手动检查更新、问题反馈及导出后定位文件功能。
+
 ## [0.4.0](https://github.com/llllllgc/FrameSense/releases/tag/v0.4.0)
 
 - 新增多图拼贴、照片墙与像素年份，共 17 种模板。电影三联可以分别放入三张照片。

@@ -2,20 +2,26 @@
 
 # 识框 · FrameSense
 
-识框是一款适用于 macOS 和 Windows 的免费离线照片拼贴工具。导入一张照片，就能把它放进相机屏幕、排成电影三联，或配上从画面中提取的色卡。
+把一张风景照放进相机屏幕，把一次旅行排成一卷胶片，或用几百张照片拼出这一年。识框是一款免费的桌面拼贴工具，照片和视频在本机处理。
 
-**[下载 Mac 版](https://github.com/llllllgc/FrameSense/releases/download/v0.4.0/FrameSense-0.4-macOS-arm64.dmg)**　·　**[下载 Windows 版](https://github.com/llllllgc/FrameSense/releases/download/v0.4.0/FrameSense-0.4-Windows-x64-Setup.exe)**　·　[查看 0.4 版本说明](https://github.com/llllllgc/FrameSense/releases/tag/v0.4.0)
+**[下载 macOS 版 · Apple 芯片](https://github.com/llllllgc/FrameSense/releases/download/v0.6.1/FrameSense-0.6.1-macOS-arm64.dmg)**　·　**[下载 Windows 版 · x64](https://github.com/llllllgc/FrameSense/releases/download/v0.6.1/FrameSense-0.6.1-Windows-x64-Setup.exe)**　·　[0.6.1 发行说明](https://github.com/llllllgc/FrameSense/releases/tag/v0.6.1)
 
-![识框 0.3 工作台，左侧选择模板，中间预览云南晨雾与尼康 Z8 的上下双联，右侧调整构图](docs/images/workspace.jpg)
+![识框工作台与导出提示](docs/images/workspace-061.jpg)
 
-## 同一张照片，三种拼贴效果
+## 选一款适合照片的模板
+
+0.6.1 提供 **24 种模板**。电影三联可以用同一张照片的三个局部，也能分别放入三张照片。
 
 | 上下双联 | 电影三联 | 摄影色卡 |
 | :---: | :---: | :---: |
 | ![上方是虚化背景中的尼康 Z8，下方是晨雾中的村落](docs/images/diptych.jpg) | ![从同一张照片中截取山脊、村落和田野，排成三幅横画面](docs/images/cinema.jpg) | ![米白相纸下方排列从照片中提取的色块](docs/images/palette.jpg) |
 | 在机背屏幕和原片之间呼应构图 | 用不同取景串起远景和细节 | 用画面里的颜色搭配相纸 |
 
-以上为 0.3 版的示例。**0.4 提供 17 种模板**，新增多图拼贴、照片墙和像素年份。电影三联可以用一张照片的不同取景，也可以分别导入三张照片。
+- **胶片日记**　从相机库的「胶片」分类选择 18 款胶卷或 3 款一次性相机。7 种胶片版式支持整卷接触印样、一次性相机日记等排法。试试导入 20 张旅行照，每行放 5 张，配米白相纸。
+- **像素年份**　批量导入照片，输入年份或数字，选择纯色、渐变或反相。反相时，照片填在数字里，背景显示渐变色。
+- **摄影参数**　按照片中可读取的 EXIF 信息显示机型、焦距、光圈、快门和 ISO。文字跟随机身方向横排或竖排，色卡可单独开关。
+
+<img src="docs/images/film-061.jpg" width="500" alt="Kodak Ektar 100 胶卷拼贴示例">
 
 ## 三步完成拼贴
 
@@ -27,7 +33,7 @@
 
 ## 把照片放进相机屏幕
 
-选择任意相机拼贴模板，点击右侧的机身名称即可打开相机库。安装包内置 **12 个品牌、122 款相机及 4 款大疆带屏遥控器**。松下 S9 和 GH7 还可以切换到侧翻屏造型。
+选择任意相机拼贴模板，点击右侧的机身名称即可打开相机库。可按品牌、机型或别名搜索，也可以只看微单。
 
 ![相机库勾选「仅看微单」并筛选索尼，右侧实时预览 α7C II 的拼贴效果](docs/images/cameras.jpg)
 
@@ -44,17 +50,28 @@
 | macOS 14 及以上 · Apple 芯片 | 打开 DMG，将「识框」拖入「应用程序」 | ⌘O / ⌘E | ⌘Z / ⇧⌘Z |
 | Windows 10/11 · x64 | 运行 EXE 安装向导，从开始菜单打开「识框」 | Ctrl+O / Ctrl+E | Ctrl+Z / Ctrl+Y |
 
-当前版本为 0.4 试用版。Mac 版使用本地临时签名，未经公证。Windows 版未签名。安装前可用 [SHA-256 校验文件](https://github.com/llllllgc/FrameSense/releases/download/v0.4.0/SHA256SUMS.txt) 核对下载内容。
+Mac 版使用本地临时签名，未经公证。Windows 版未签名。安装前可用 [SHA-256 校验文件](https://github.com/llllllgc/FrameSense/releases/download/v0.6.1/SHA256SUMS.txt) 核对下载内容。
 
-## 版本更新与反馈
+## 保存与更新
 
-- [查看全部版本](https://github.com/llllllgc/FrameSense/releases) · [查看更新日志](CHANGELOG.md)
-- [提交问题或功能建议](https://github.com/llllllgc/FrameSense/issues/new) · [查看已有反馈](https://github.com/llllllgc/FrameSense/issues)
+- 导出成功后，点击提示中的按钮即可在文件夹中定位作品。胶片和照片墙仅使用照片。
+- 打开「关于」手动检查更新。识框联网查询 GitHub 最新发行版，发现新版本后可前往下载页自行安装。
+- [反馈问题](https://github.com/llllllgc/FrameSense/issues) 时请附上系统、应用版本和复现步骤。公开截图前请遮挡私人信息。
 
-反馈时请附上系统版本、识框版本、模板名称和复现步骤。这里的讨论公开可见，请先遮挡截图中的私人信息。
+<details>
+<summary>胶卷照片来源与许可</summary>
 
-## 关于此仓库
+以下六张照片由 El Grafo 拍摄，来源为 Wikimedia Commons。原图及抠图、裁切与缩放后的衍生图片均使用 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。应用的胶片选择器内可展开图片来源与许可。
 
-识框免费使用，采用闭源开发。这里提供安装包、使用说明和更新记录。请下载 **DMG** 或 **EXE**。GitHub 自动生成的 Source code 压缩包只包含下载页文档和图片，不能安装应用。
+| 素材及原图 | 透明图像素 |
+| --- | ---: |
+| [apx400](https://commons.wikimedia.org/wiki/File:Agfaphoto_APX_400_(new_emulsion)_135_film_cartridge_01.jpg) | 1693 × 2846 |
+| [delta3200](https://commons.wikimedia.org/wiki/File:Ilford_Delta_3200_Professional_135_film_cartridge_01.jpg) | 1618 × 2826 |
+| [ektar100](https://commons.wikimedia.org/wiki/File:Kodak_Ektar_100_135_film_cartridge_(01).jpg) | 1752 × 2283 |
+| [panf50](https://commons.wikimedia.org/wiki/File:Ilford_Pan_F_Plus_50_135_film_cartridge_01.jpg) | 1597 × 2842 |
+| [portra160](https://commons.wikimedia.org/wiki/File:Kodak_Portra_160_135_film_cartridge_(01).jpg) | 1267 × 2214 |
+| [ultra400](https://commons.wikimedia.org/wiki/File:Kodak_Ultramax_400_135_film_cartridge.jpg) | 1263 × 2282 |
 
-摄影作品、机身图片及各品牌商标归各自权利人所有。第三方组件遵循各自的许可协议。如有素材相关问题，请通过 [Issues](https://github.com/llllllgc/FrameSense/issues) 联系维护者。
+</details>
+
+[查看更新日志](CHANGELOG.md)
