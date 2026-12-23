@@ -4,13 +4,13 @@
 
 把一张风景照放进相机屏幕，把一次旅行排成一卷胶片，或用几百张照片拼出这一年。识框是一款免费的桌面拼贴工具，照片和视频在本机处理。
 
-[识框官网](https://framesense.lumeve.top/)　·　**[下载 macOS 版 · Apple 芯片](https://github.com/llllllgc/FrameSense/releases/download/v0.8.1/FrameSense-0.8.1-macOS-arm64.dmg)**　·　**[下载 Windows 版 · x64](https://github.com/llllllgc/FrameSense/releases/download/v0.8.1/FrameSense-0.8.1-Windows-x64-Setup.exe)**　·　[0.8.1 发行说明](https://github.com/llllllgc/FrameSense/releases/tag/v0.8.1)
+[识框官网](https://framesense.lumeve.top/)　·　**[下载 macOS 版 · Apple 芯片](https://github.com/llllllgc/FrameSense/releases/download/v0.9.0/FrameSense-0.9.0-macOS-arm64.dmg)**　·　**[下载 Windows 版 · x64](https://github.com/llllllgc/FrameSense/releases/download/v0.9.0/FrameSense-0.9.0-Windows-x64-Setup.exe)**　·　[0.9.0 发行说明](https://github.com/llllllgc/FrameSense/releases/tag/v0.9.0)
 
 ![识框工作台与导出提示](docs/images/workspace-061.jpg)
 
 ## 选一款适合照片的模板
 
-0.8.1 提供 **33 种模板**。照片墙和像素年份可按照片数量自动排版并分批入场。电影三联可以用同一张照片的三个局部，也能分别放入三张照片。
+0.9.0 支持胶片手账与九宫格有痕、无痕拆分。照片墙和像素年份可按照片数量自动排版并分批入场。电影三联可以用同一张照片的三个局部，也能分别放入三张照片。
 
 | 上下双联 | 电影三联 | 摄影色卡 |
 | :---: | :---: | :---: |
@@ -48,14 +48,14 @@
 
 ## 安装与快捷键
 
-**从 0.8.0 或更早版本升级，请先安装一次完整的 0.8.1。** 后续有匹配的增量包时，在消息中心点击「立即更新」，下载完成后重启识框即可。
+**升级到 0.9.0 可直接下载对应平台的完整安装包。** 后续有匹配的增量包时，在消息中心点击「立即更新」，下载完成后重启识框即可。
 
 | 平台 | 安装方式 | 导入 / 导出 | 撤销 / 重做 |
 | --- | --- | --- | --- |
 | macOS 14 及以上 · Apple 芯片 | 打开 DMG，将「识框」拖入「应用程序」 | ⌘O / ⌘E | ⌘Z / ⇧⌘Z |
 | Windows 10/11 · x64 | 运行 EXE 安装向导，从开始菜单打开「识框」 | Ctrl+O / Ctrl+E | Ctrl+Z / Ctrl+Y |
 
-Mac 版使用本地临时签名，未经公证。Windows 版未签名。安装前可用 [SHA-256 校验文件](https://github.com/llllllgc/FrameSense/releases/download/v0.8.1/SHA256SUMS.txt) 核对下载内容。
+Mac 版使用本地临时签名，未经公证。Windows 版未签名。安装前可用 [SHA-256 校验文件](https://github.com/llllllgc/FrameSense/releases/download/v0.9.0/SHA256SUMS.txt) 核对下载内容。
 
 ## 保存与更新
 
